@@ -21,7 +21,7 @@
 | --- | --- |
 | 요청 필터링 | AWS WAF 관리형 규칙, 경로·쿼리 검사, 요청 빈도 제한 |
 | 정적 파일 보호 | CloudFront Origin Access Control을 사용하는 S3 오리진과 버킷 정책 |
-| 전송 보안 | CloudFront HTTPS 리디렉션과 보안 응답 헤더 |
+| 전송 보안 | CloudFront 뷰어 요청의 HTTPS 리디렉션 |
 
 ## 🏗️ 시스템 아키텍처
 
